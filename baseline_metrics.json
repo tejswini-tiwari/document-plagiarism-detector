@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "label": "baseline",
+    "timestamp": "2026-12-19 19:55:32",
+    "elapsed_sec": 93.47,
+    "similarity_threshold": 0.65,
+    "model_name": "BAAI/bge-m3",
+    "reranker_model": "BAAI/bge-reranker-v2-m3",
+    "num_source_papers": 28,
+    "num_eval_docs": 80,
+    "num_eval_chunks": 1034,
+    "paraphrase_backend": "humarin/chatgpt_paraphraser_on_T5_base"
+  },
+  "overall": {
+    "tp": 76,
+    "fp": 19,
+    "fn": 20,
+    "precision": 0.8,
+    "recall": 0.7917,
+    "f1": 0.7958,
+    "tn": 919,
+    "char_precision": 0.6665,
+    "char_recall": 0.9182,
+    "char_f1": 0.7723,
+    "granularity": 1.0,
+    "plagdet": 0.7723,
+    "clean_doc_fpr": 0.1562,
+    "clean_chunk_fpr": 0.0209,
+    "clean_docs_flagged": 5,
+    "clean_docs_total": 32,
+    "pr_auc": 0.5251,
+    "best_threshold_f1": 0.725,
+    "best_f1_on_curve": 0.8571
+  },
+  "per_attack": {
+    "verbatim": {
+      "tp": 24,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231,
+      "char_precision": 0.8136,
+      "char_recall": 1.0,
+      "char_f1": 0.8972,
+      "granularity": 1.0,
+      "plagdet": 0.8972
+    },
+    "light_edit": {
+      "tp": 24,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9231,
+      "recall": 1.0,
+      "f1": 0.96,
+      "char_precision": 0.9121,
+      "char_recall": 1.0,
+      "char_f1": 0.954,
+      "granularity": 1.0,
+      "plagdet": 0.954
+    },
+    "paraphrase": {
+      "tp": 24,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.8889,
+      "recall": 1.0,
+      "f1": 0.9412,
+      "char_precision": 0.8167,
+      "char_recall": 1.0,
+      "char_f1": 0.8991,
+      "granularity": 1.0,
+      "plagdet": 0.8991
+    },
+    "buried_copy": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 20,
+      "precision": 0.6667,
+      "recall": 0.1667,
+      "f1": 0.2667,
+      "char_precision": 0.1538,
+      "char_recall": 0.2088,
+      "char_f1": 0.1771,
+      "granularity": 1.0,
+      "plagdet": 0.1771
+    }
+  }
+}
